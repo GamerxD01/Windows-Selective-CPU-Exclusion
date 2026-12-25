@@ -1,0 +1,113 @@
+<svg viewBox="0 0 1440 1050" width="1440" height="1050" xmlns="http://www.w3.org/2000/svg">
+<title>Ryzen 5 6600H boot results</title>
+<rect x="0" y="0" width="1440" height="1050" fill="#0f1c30" rx="0"/>
+<text x="70" y="78" font-family="DejaVu Sans Mono" font-size="26" font-weight="700" text-anchor="start" fill="#67e5c2">WINDOWS 11    /    AMD RYZEN 5 6600H</text>
+<text x="1370" y="78" font-family="DejaVu Sans Mono" font-size="24" font-weight="400" text-anchor="end" fill="#aec3db">IDEAPAD GAMING 3   ·   15ARH7</text>
+<text x="66" y="181" font-family="Inter, Arial, sans-serif" font-size="77" font-weight="700" text-anchor="start" fill="#ecf4fd">Eight threads failed to boot.</text>
+<text x="66" y="269" font-family="Inter, Arial, sans-serif" font-size="73" font-weight="700" text-anchor="start" fill="#67e5c2">Ten worked with two IDs excluded.</text>
+<text x="70" y="348" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#ecf4fd">Windows startup tests</text>
+<text x="1368" y="348" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="end" fill="#aec3db">Logical processors</text>
+<text x="70" y="418" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#ecf4fd">Windows limit</text>
+<text x="477" y="418" font-family="DejaVu Sans Mono" font-size="32" font-weight="700" text-anchor="end" fill="#ecf4fd">4</text>
+<rect x="505" y="388" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="556" y="388" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="607" y="388" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="658" y="388" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="709" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="760" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="811" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="862" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="913" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="964" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1015" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1066" y="388" width="43" height="35" fill="#283c53" rx="5"/>
+<text x="1370" y="416" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#67e5c2">Booted</text>
+<text x="70" y="490" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#ecf4fd">Windows limit</text>
+<text x="477" y="490" font-family="DejaVu Sans Mono" font-size="32" font-weight="700" text-anchor="end" fill="#ecf4fd">6</text>
+<rect x="505" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="556" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="607" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="658" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="709" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="760" y="460" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="811" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="862" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="913" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="964" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1015" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1066" y="460" width="43" height="35" fill="#283c53" rx="5"/>
+<text x="1370" y="488" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#ffbb82">Failed</text>
+<text x="70" y="562" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#ecf4fd">Windows limit</text>
+<text x="477" y="562" font-family="DejaVu Sans Mono" font-size="32" font-weight="700" text-anchor="end" fill="#ecf4fd">8</text>
+<rect x="505" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="556" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="607" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="658" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="709" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="760" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="811" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="862" y="532" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="913" y="532" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="964" y="532" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1015" y="532" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1066" y="532" width="43" height="35" fill="#283c53" rx="5"/>
+<text x="1370" y="560" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#ffbb82">Failed</text>
+<text x="70" y="634" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#ecf4fd">Stock configuration</text>
+<text x="477" y="634" font-family="DejaVu Sans Mono" font-size="32" font-weight="700" text-anchor="end" fill="#ecf4fd">12</text>
+<rect x="505" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="556" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="607" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="658" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="709" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="760" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="811" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="862" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="913" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="964" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="1015" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<rect x="1066" y="604" width="43" height="35" fill="#ffbb82" rx="5"/>
+<text x="1370" y="632" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#ffbb82">Failed</text>
+<text x="70" y="706" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#ecf4fd">ACPI override</text>
+<text x="477" y="706" font-family="DejaVu Sans Mono" font-size="32" font-weight="700" text-anchor="end" fill="#ecf4fd">10</text>
+<rect x="505" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="556" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="607" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="658" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="709" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="760" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="811" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="862" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="913" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="964" y="676" width="43" height="35" fill="#67e5c2" rx="5"/>
+<rect x="1015" y="676" width="43" height="35" fill="#283c53" rx="5"/>
+<rect x="1066" y="676" width="43" height="35" fill="#283c53" rx="5"/>
+<text x="1370" y="704" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#67e5c2">Booted</text>
+<rect x="70" y="759" width="1300" height="2" fill="#35465a" rx="0"/>
+<text x="70" y="822" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#ecf4fd">Processor APIC IDs on this laptop</text>
+<text x="1370" y="822" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="end" fill="#ffbb82">04 and 05 excluded at boot</text>
+<rect x="70" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="119" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">00</text>
+<rect x="179" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="228" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">01</text>
+<rect x="288" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="337" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">02</text>
+<rect x="397" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="446" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">03</text>
+<rect x="506" y="851" width="99" height="70" fill="#432e29" rx="8"/>
+<text x="555" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#ffbb82">× 04</text>
+<rect x="615" y="851" width="99" height="70" fill="#432e29" rx="8"/>
+<text x="664" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#ffbb82">× 05</text>
+<rect x="724" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="773" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">06</text>
+<rect x="833" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="882" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">07</text>
+<rect x="942" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="991" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">08</text>
+<rect x="1051" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="1100" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">09</text>
+<rect x="1160" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="1209" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">10</text>
+<rect x="1269" y="851" width="99" height="70" fill="#67e5c2" rx="8"/>
+<text x="1318" y="896" font-family="DejaVu Sans Mono" font-size="27" font-weight="700" text-anchor="middle" fill="#0f1c30">11</text>
+<text x="70" y="996" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#aec3db">One laptop  /  5 cores, 10 logical processors  /  Root cause and long-term stability unknown</text>
+</svg>
