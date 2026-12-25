@@ -6,17 +6,7 @@ The day before a hackathon, I had a laptop that could boot Windows with four log
 
 I eventually got Windows 11 running with **five cores and ten logical processors**. I used a standalone GRUB loader to change the processor information Windows received at boot. I kept the existing Windows installation, both SSDs and the motherboard.
 
-```mermaid
-flowchart TD
-    U[UEFI] -->|First boot option| G[Standalone GRUB on SSD]
-    G --> A[Modified MADT in memory]
-    A --> W[Windows Boot Manager]
-    U -->|Direct boot skips override| W
-    W -->|Manual fallback| F[4 logical processors]
-    W -->|Default Windows entry| D{Modified MADT active?}
-    D -->|Yes| T[10 logical processors observed]
-    D -->|No| R[All 12 visible, startup may fail]
-```
+![Windows boot tests on one Ryzen 5 6600H. Four logical processors worked. Six, eight and the original twelve failed in the reported tests. With APIC IDs 4 and 5 excluded, ten worked.](Ryzen-6600H-boot-results.svg)
 
 > **Scope and risk**  
 > This is a report from one machine. I disabled Secure Boot for the unsigned loader, which reduces boot protection. A bad table can prevent startup. Firmware changes can invalidate the mapping, and boot changes can trigger BitLocker recovery. I am withholding the executable, device-specific tables, BCD exports and crash dumps. The ID pair below applies only to this laptop.
@@ -54,6 +44,18 @@ The gap in the working set was the clue. The Linux logical CPU numbers, Windows 
 ### Why two boot menus matter
 
 **UEFI** decides whether the standalone loader runs. **Windows Boot Manager** then chooses the Windows configuration. Both routes lead to the same Windows menu on this laptop. Going straight to the original Windows Boot Manager skips the override and can leave all twelve processors visible. My fallback requires actively selecting the four-processor entry. It is not automatic failover.
+
+```mermaid
+flowchart TD
+    U[UEFI] -->|First boot option| G[Standalone GRUB on SSD]
+    G --> A[Modified MADT in memory]
+    A --> W[Windows Boot Manager]
+    U -->|Direct boot skips override| W
+    W -->|Manual fallback| F[4 logical processors]
+    W -->|Default Windows entry| D{Modified MADT active?}
+    D -->|Yes| T[10 logical processors observed]
+    D -->|No| R[All 12 visible, startup may fail]
+```
 
 ## What I would like to learn
 
